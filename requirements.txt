@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+pypdf
+sentence-transformers
+chromadb
+fastapi
+uvicorn
+groq
+python-dotenv
+cryptography
+fonttools

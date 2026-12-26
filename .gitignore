@@ -1,0 +1,15 @@
+# Secrets (Groq key)
+.env
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Generated data (ye dobara ban jata hai)
+data/chroma/
+data/pdfs/
+data/pdfs_backup/
+
+# Misc
+files.txt
